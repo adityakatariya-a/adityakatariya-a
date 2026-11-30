@@ -72,8 +72,6 @@
 </picture>
 <br /><br />
  
-[![GitHub Contribution Calendar](https://ghchart.rshah.org/70a5fd/adityakatariya-a)](https://github.com/adityakatariya-a)
- 
 </div>
 ---
  
